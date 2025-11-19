@@ -1,0 +1,24 @@
+{
+  "name": "jwt-token-example",
+  "version": "1.0.0",
+  "description": "JWT Authentication example with Express API, React Frontend, and React Native Mobile",
+  "private": true,
+  "workspaces": [
+    "api",
+    "client",
+    "mobile"
+  ],
+  "scripts": {
+    "install-all": "npm install",
+    "dev": "concurrently \"npm run dev:api\" \"npm run dev:client\"",
+    "dev:api": "npm run dev --workspace=api",
+    "dev:client": "npm run dev --workspace=client",
+    "dev:mobile": "npm start --workspace=mobile",
+    "start:api": "npm start --workspace=api",
+    "start:client": "npm start --workspace=client",
+    "start:mobile": "npm start --workspace=mobile"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
